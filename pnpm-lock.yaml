@@ -31,7 +31,7 @@ importers:
         version: 5.2.2
       '@internationalized/date':
         specifier: ^3.10.0
-        version: 3.11.0
+        version: 3.12.4
       '@lucide/svelte':
         specifier: ^0.577.0
         version: 0.577.0(svelte@5.55.7(@typescript-eslint/types@8.79.0))
@@ -55,7 +55,7 @@ importers:
         version: 5.18.1(@types/node@24.12.2)(jiti@2.6.1)(lightningcss@1.30.2)(rollup@4.60.1)(supports-color@9.4.0)(typescript@5.9.3)(yaml@2.8.3)
       bits-ui:
         specifier: ^2.14.4
-        version: 2.15.5(@internationalized/date@3.11.0)(svelte@5.55.7(@typescript-eslint/types@8.79.0))
+        version: 2.15.5(@internationalized/date@3.12.4)(svelte@5.55.7(@typescript-eslint/types@8.79.0))
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -807,8 +807,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@internationalized/date@3.11.0':
-    resolution: {integrity: sha512-BOx5huLAWhicM9/ZFs84CzP+V3gBW6vlpM02yzsdYC7TGlZJX1OJiEEHcSayF00Z+3jLlm4w79amvSt6RqKN3Q==}
+  '@internationalized/date@3.12.4':
+    resolution: {integrity: sha512-M1dEn4c1U1HsSlaVR8upZtSqvXrTkHDfv18H01uCSJyjVLDxnBR38v/fMxecmlwXKR4i9HeZcmgQAPE6A+aGJQ==}
 
   '@isaacs/cliui@8.0.2':
     resolution: {integrity: sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA==}
@@ -4529,7 +4529,7 @@ snapshots:
   '@img/sharp-win32-x64@0.34.5':
     optional: true
 
-  '@internationalized/date@3.11.0':
+  '@internationalized/date@3.12.4':
     dependencies:
       '@swc/helpers': 0.5.18
 
@@ -5370,11 +5370,11 @@ snapshots:
 
   binary-extensions@2.3.0: {}
 
-  bits-ui@2.15.5(@internationalized/date@3.11.0)(svelte@5.55.7(@typescript-eslint/types@8.79.0)):
+  bits-ui@2.15.5(@internationalized/date@3.12.4)(svelte@5.55.7(@typescript-eslint/types@8.79.0)):
     dependencies:
       '@floating-ui/core': 1.7.4
       '@floating-ui/dom': 1.7.5
-      '@internationalized/date': 3.11.0
+      '@internationalized/date': 3.12.4
       esm-env: 1.2.2
       runed: 0.35.1(svelte@5.55.7(@typescript-eslint/types@8.79.0))
       svelte: 5.55.7(@typescript-eslint/types@8.79.0)
